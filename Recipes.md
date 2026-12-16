@@ -50,11 +50,11 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Blaze Pike | 1 × Blaze Rod | Shapeless |
 | Bonefish | 3 × Bone | Shapeless |
 | Brown Shroomfin | 5 × Brown Mushroom | Shapeless |
-| Charged Bullhead | 5 × Redstone Dust | Shapeless |
+| Charged Bullhead | 3 × Redstone Dust | Shapeless |
 | Chorus Koi | 4 × Popped Chorus Fruit | Shapeless |
 | Coal Crucian | 1 × Coal | Shapeless |
 | Copper Minnow | 1 × Raw Copper | Shapeless |
-| Crystal Mullet | 5 × Lapis Lazuli | Shapeless |
+| Crystal Mullet | 3 × Lapis Lazuli | Shapeless |
 | Dripstone Pufferfish | 4 × Pointed Dripstone | Shapeless |
 | Sulfurspine | 4 × Sulfur Spike | Shapeless |
 | Frostspine | 4 × Icicle | Shapeless |
