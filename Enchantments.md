@@ -23,8 +23,9 @@ Awakened Rod and Infernal Line are treasure enchantments. Luminous Float is a no
 | Curse of False Bite | I | A 30% chance to cancel the catch. |
 | Curse of the Abyss | I | A 20% chance to spawn a Drowned at the hook. |
 | Curse of Scorching Line | I | Sets the angler on fire for five seconds. |
+| Curse of Still Waters | III | Adds 5 seconds per level to the base wait for a bite in water or lava. Incompatible with Lure. |
 | Curse of Misfortune of the Sea | III | Subtracts 10 fishing luck per level. Incompatible with Luck of the Sea. |
 
-The first three curses check **both hands** when you reel in. A cursed rod in your offhand can affect a catch made with the other rod. If False Bite cancels the catch, the Abyss and Scorching Line checks are skipped. Misfortune applies to the rod used for the cast.
+The first three curses check **both hands** when you reel in. A cursed rod in your offhand can affect a catch made with the other rod. If False Bite cancels the catch, the Abyss and Scorching Line checks are skipped. Still Waters and Misfortune apply to the rod used for the cast.
 
 See [Fishing odds](Fishing-Odds) for the effect of negative luck.
