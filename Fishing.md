@@ -36,24 +36,26 @@ Save **Pearl Sardine** for an Ender Pearl or **Chorus Koi** for four Popped Chor
 
 ## Caves
 
-Cave biomes qualify at any height. In other biomes, the bobber must be **below Y 50** with the sky blocked above the water. A roof over a pond at sea level will not turn it into a cave.
+Deep Dark, Dripstone Caves, Ice Caves, Lush Caves and Sulfur Caves always use their own fish tables at any height.
 
-At zero luck, 70% of fish rolls in a cave use the depth table. The other 30% use the biome. Each point of luck shifts one percentage point toward the depth table. At -10, -20 and -30 luck, fish account for 30% of all water catches. Of those fish rolls, 60%, 50% and 40% respectively use the depth table. The numbers below apply only after the depth table is selected.
+In all other biomes, fish rolls use the regular biome table at **Y 31 or higher** and the depth table at **Y 30 or lower**. The bobber's position determines the table. Sky exposure and luck have no effect on this choice. Junk and treasure are rolled first.
 
-| Bobber height | Catches within the depth table |
-| --- | --- |
-| Y ≥ 50 | Coal Crucian 50%, Copper Minnow 50% |
-| Y 30 to 49 | Coal Crucian 30%, Copper Minnow 30%, Iron Bass 40% |
-| Y 15 to 29 | Coal Crucian 25%, Copper Minnow 25%, Iron Bass 40%, Specular Snapper 10% |
-| Y −10 to 14 | Coal Crucian 30%, Iron Bass 50%, Specular Snapper 10%, Cave Trout 10% |
-| Y −30 to −11 | Iron Bass 20%, Crystal Mullet 33%, Charged Bullhead 33%, Specular Snapper 7%, Cave Trout 7% |
-| Y ≤ −31 | Iron Bass 10%, Crystal Mullet 25%, Charged Bullhead 25%, Amethyst Catfish 15%, Emerald Salmon 10%, Diamond Koi 5%, Specular Snapper 5%, Cave Trout 5% |
+These tables use the standard [four-tier odds](Fishing-Odds). The percentages below apply to fish rolls at zero luck.
 
-For **Diamond Koi**, aim for Y −31 or lower. At Y −30 the bobber is still in the band above it.
+| Bobber height | Tier 1 (50%) | Tier 2 (30%) | Tier 3 (13%) | Tier 4 (7%) |
+|---|---|---|---|---|
+| Y 15 to 30 | Raw Cod | Coal Crucian | Copper Minnow | Iron Bass |
+| Y 0 to 14 | Raw Cod | Coal Crucian | Iron Bass | Crystal Mullet |
+| Y −15 to −1 | Raw Cod | Coal Crucian | Crystal Mullet | Charged Bullhead |
+| Y −30 to −16 | Raw Salmon | Coal Crucian | Charged Bullhead | Amethyst Catfish |
+| Y −45 to −31 | Raw Salmon | Coal Crucian | Charged Bullhead | Emerald Salmon |
+| Y ≤ −46 | Raw Salmon | Coal Crucian | Charged Bullhead | Emerald Salmon or Diamond Koi |
+
+At Y −46 or lower, Emerald Salmon and Diamond Koi split tier 4 equally. Each accounts for 3.5% of fish rolls at zero luck. Fishing Dynamite has −5 luck, so only the first two tiers are available in these depth tables.
 
 ### Deep Dark
 
-At zero luck, 30% of fish rolls in the Deep Dark use the biome row above. The other 70% use the depth table. The **Sculk Anglerfish** accounts for 13% of the biome rolls. Craft one into two Sculk blocks or cook it for one Cooked Angler Fish.
+At zero luck, the **Sculk Anglerfish** accounts for 13% of fish rolls in the Deep Dark. Craft one into two Sculk blocks or cook it for one Cooked Angler Fish.
 
 ## Lava
 

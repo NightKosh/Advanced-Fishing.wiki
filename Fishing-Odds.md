@@ -22,7 +22,7 @@ First the game picks junk, fish or treasure. These percentages apply to a succes
 | 5 | 0% | 92% | 8% |
 | 6 | 0% | 91% | 9% |
 
-[Curse of Misfortune of the Sea](Enchantments) gives -10, -20 or -30 luck before other bonuses. At **-10 luck or lower**, junk is capped at 70%. The remaining 30% of water catches are fish. Lower luck still affects fish tiers and cave selection. The tier odds below only apply if the game reaches a fish table.
+[Curse of Misfortune of the Sea](Enchantments) gives -10, -20 or -30 luck before other bonuses. At **-10 luck or lower**, junk is capped at 70%. The remaining 30% of water catches are fish. Lower luck still affects fish tiers. Biome and depth alone determine which fish table applies. The tier odds below only apply if the game reaches a fish table.
 
 The fish roll then selects a [biome or cave table](Fishing). In an unsupported biome the mod uses the default fish table. If that also yields nothing, it falls back to vanilla fish.
 
