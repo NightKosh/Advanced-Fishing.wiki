@@ -1,0 +1,95 @@
+[Home](Home) / Recipes
+
+Use raw catches for crafting. Cooking changes the item and removes its crafting options. For example, a **Magma Jellyfish** makes Magma Cream on its own or a Lava Bucket with an empty Bucket.
+
+- [Cooking](Cooking) lists furnace, smoker and campfire results.
+- [Potions](Potions) covers both brewing recipes.
+- [Fishing](Fishing) and [Crab Pots](Crab-Pots) show where to find ingredients.
+
+## Equipment
+
+Each grid shows the crafting table from top to bottom. Each occupied slot takes one item.
+
+### Chum Bucket
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Rotten Flesh | Spider Eye | Rotten Flesh |
+| Bone | Bread | Bone |
+| Rotten Flesh | Bucket | Rotten Flesh |
+
+Makes **one Chum Bucket**. Throw it into water and cast near the chum to shorten the wait for bites.
+
+### Crab Pot
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Stick | String | Stick |
+| String | *Empty* | String |
+| Any Planks | Any Planks | Any Planks |
+
+Makes **one Crab Pot**. Leave the center empty. Use Rotten Flesh as [bait](Crab-Pots) after placement.
+
+### Fishing Dynamite
+
+Place **1 × TNT** in any crafting slot for **2 × Fishing Dynamite**. See [Fishing](Fishing) for the catch rules.
+
+## Fish and squid
+
+One input item is enough unless a quantity is shown. For a horizontal pair, place the two fish in adjacent slots in the same row.
+
+| Raw input | Output | Layout |
+| --- | --- | --- |
+| 2 × Diamond Koi | 1 × Diamond | Horizontal pair |
+| 2 × Obsidian Bream | 1 × Obsidian | Horizontal pair |
+| 2 × Sponge Eater | 1 × Sponge | Horizontal pair |
+| Abyssal Lurker | 4 × Prismarine Shard | Shapeless |
+| Amethyst Catfish | 1 × Amethyst Shard | Shapeless |
+| Angler Fish | 2 × Prismarine Crystals | Shapeless |
+| Blaze Pike | 1 × Blaze Rod | Shapeless |
+| Bonefish | 3 × Bone | Shapeless |
+| Brown Shroomfin | 5 × Brown Mushroom | Shapeless |
+| Charged Bullhead | 5 × Redstone Dust | Shapeless |
+| Chorus Koi | 4 × Popped Chorus Fruit | Shapeless |
+| Coal Crucian | 1 × Coal | Shapeless |
+| Copper Minnow | 1 × Raw Copper | Shapeless |
+| Crystal Mullet | 5 × Lapis Lazuli | Shapeless |
+| Emerald Salmon | 1 × Emerald | Shapeless |
+| Ender Shad | 1 × End Stone | Shapeless |
+| Explosive Crucian | 3 × Gunpowder | Shapeless |
+| Flarefin Koi | 2 × Glowstone Dust | Shapeless |
+| Frost Minnow | 1 × Ice | Shapeless |
+| Fungi Catfish | 2 × Nether Wart | Shapeless |
+| Glacier Anchovy | 1 × Packed Ice | Shapeless |
+| Iron Bass | 1 × Raw Iron | Shapeless |
+| Jellyfish + Bucket | 1 × Water Bucket | Shapeless |
+| Magma Jellyfish | 1 × Magma Cream | Shapeless |
+| Magma Jellyfish + Bucket | 1 × Lava Bucket | Shapeless |
+| Mud Tuna | 4 × Clay Ball | Shapeless |
+| Nether Sturgeon | 1 × Netherrack | Shapeless |
+| Pearl Sardine | 1 × Ender Pearl | Shapeless |
+| Quartz Chub | 4 × Nether Quartz | Shapeless |
+| Red Shroomfin | 5 × Red Mushroom | Shapeless |
+| Sandy Bass | 1 × Sand | Shapeless |
+| Snowy Walleye | 4 × Snowball | Shapeless |
+| Squid | 1 × Ink Sac | Shapeless |
+| Sunfish | 1 × Gold Ingot | Shapeless |
+| Swamp Plaice | 1 × Lily Pad | Shapeless |
+| Withered Crucian | 1 × Soul Sand | Shapeless |
+
+## Crustaceans
+
+Fill a 2 × 2 square with four of the same catch. Each row is a separate recipe.
+
+| Raw input | Output |
+| --- | --- |
+| 4 × Brain Coral Crab | 1 × Brain Coral Block |
+| 4 × Brimstone Crayfish | 1 × Sulfur |
+| 4 × Bubble Coral Crab | 1 × Bubble Coral Block |
+| 4 × Fire Coral Crab | 1 × Fire Coral Block |
+| 4 × Horn Coral Crab | 1 × Horn Coral Block |
+| 4 × King Crab | 1 × Calcite |
+| 4 × Snow Crab | 1 × Calcite |
+| 4 × Spider Crab | 1 × Calcite |
+| 4 × Tube Coral Crab | 1 × Tube Coral Block |
+| 4 × Vermilion Crab | 1 × Cinnabar |
