@@ -51,7 +51,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | 1 × Cooked Ray | Phantom Ray, Swamp Ray |
 | 1 × Cooked Salmon | Emerald Salmon, Geyser Salmon |
 | 1 × Cooked Shrimp | Shrimp |
-| 1 × Cooked Pufferfish | Dripstone Pufferfish, Pufferfish |
+| 1 × Cooked Pufferfish | Dripstone Pufferfish, Pufferfish, Sulfurspine |
 | 1 × Cooked Squid | Glow Squid, Squid |
 | 2 × Cooked Cod | Angelfish, Mandarinfish, Obsidian Bream, Sunfish |
 | 2 × Cooked Crab | Spider Crab |

@@ -56,6 +56,7 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Copper Minnow | 1 × Raw Copper | Shapeless |
 | Crystal Mullet | 5 × Lapis Lazuli | Shapeless |
 | Dripstone Pufferfish | 4 × Pointed Dripstone | Shapeless |
+| Sulfurspine | 4 × Sulfur Spike | Shapeless |
 | Emerald Salmon | 1 × Emerald | Shapeless |
 | Ender Shad | 1 × End Stone | Shapeless |
 | Explosive Crucian | 3 × Gunpowder | Shapeless |
