@@ -1,5 +1,7 @@
 [Home](Home) / Potions and brewing
 
+![luck_potion](https://github.com/user-attachments/assets/756591be-1ade-4509-8075-3d4dae9ab025)
+
 Both recipes start with an **Awkward Potion**. Keep the fish raw. Cooking it first gives food and prevents you from using it in the brewing stand.
 
 | Base | Ingredient | Result | Where to fish |

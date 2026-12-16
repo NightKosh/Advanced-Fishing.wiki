@@ -2,6 +2,8 @@
 
 Cast in different biomes, fish in lava, or leave a baited Crab Pot on the bottom of a pool. This wiki covers the Minecraft 26.4 build with default settings.
 
+![advanced_fishing](https://github.com/user-attachments/assets/daff63c8-1043-4679-8103-b3d3341e8539)
+
 ## Start here
 
 | I want to… | Guide |

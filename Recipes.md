@@ -10,6 +10,8 @@ Use raw catches for crafting. Cooking changes the item and removes its crafting 
 
 Each grid shows the crafting table from top to bottom. Each occupied slot takes one item.
 
+![fish_recipes](https://github.com/user-attachments/assets/86962ad6-e753-4bc2-abff-e0d596bdc37f)
+
 ### Chum Bucket
 
 | Left | Center | Right |
@@ -35,6 +37,11 @@ Makes **one Crab Pot**. Leave the center empty. Use Rotten Flesh as [bait](Crab-
 Place **1 × TNT** in any crafting slot for **2 × Fishing Dynamite**. See [Fishing](Fishing) for the catch rules.
 
 ## Fish and squid
+
+![fish_recipes](https://github.com/user-attachments/assets/f97f0c2a-d386-4a5b-aaae-fdb2e8f8bbb2)
+![fish_recipes](https://github.com/user-attachments/assets/2419ba93-bf8b-467d-9bda-85cde5995472)
+![fish_recipes](https://github.com/user-attachments/assets/f262f5ad-c80c-44ff-8ea3-fe064e3fee93)
+![fish_recipes](https://github.com/user-attachments/assets/9e011d79-fc0e-4ffa-b091-4f0b84f51ffd)
 
 One input item is enough unless a quantity is shown. For a horizontal pair, place the two fish in adjacent slots in the same row.
 
@@ -90,17 +97,19 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 
 ## Crustaceans
 
+![fish_recipes](https://github.com/user-attachments/assets/44d1e20e-2d96-4418-a18d-3298fd1676e8)
+
 Fill a 2 × 2 square with four of the same catch. Each row is a separate recipe.
 
 | Raw input | Output |
 | --- | --- |
 | 4 × Brain Coral Crab | 1 × Brain Coral Block |
-| 4 × Brimstone Crayfish | 1 × Sulfur |
 | 4 × Bubble Coral Crab | 1 × Bubble Coral Block |
 | 4 × Fire Coral Crab | 1 × Fire Coral Block |
 | 4 × Horn Coral Crab | 1 × Horn Coral Block |
+| 4 × Tube Coral Crab | 1 × Tube Coral Block |
 | 4 × King Crab | 1 × Calcite |
 | 4 × Snow Crab | 1 × Calcite |
 | 4 × Spider Crab | 1 × Calcite |
-| 4 × Tube Coral Crab | 1 × Tube Coral Block |
 | 4 × Vermilion Crab | 1 × Cinnabar |
+| 4 × Brimstone Crayfish | 1 × Sulfur |
