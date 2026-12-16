@@ -59,6 +59,7 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Explosive Crucian | 3 × Gunpowder | Shapeless |
 | Flarefin Koi | 2 × Glowstone Dust | Shapeless |
 | Frost Minnow | 1 × Ice | Shapeless |
+| 2 × Geyser Salmon | 1 × Magma Block | Horizontal pair |
 | Fungi Catfish | 2 × Nether Wart | Shapeless |
 | Glacier Anchovy | 1 × Packed Ice | Shapeless |
 | Iron Bass | 1 × Raw Iron | Shapeless |

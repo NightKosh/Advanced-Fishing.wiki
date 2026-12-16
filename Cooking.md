@@ -48,7 +48,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | 1 × Cooked Koi | Chorus Koi, Cursed Koi, Diamond Koi, Flarefin Koi, Golden Koi |
 | 1 × Cooked Pike | Blaze Pike, Pike |
 | 1 × Cooked Ray | Phantom Ray, Swamp Ray |
-| 1 × Cooked Salmon | Emerald Salmon |
+| 1 × Cooked Salmon | Emerald Salmon, Geyser Salmon |
 | 1 × Cooked Shrimp | Shrimp |
 | 1 × Cooked Squid | Glow Squid, Squid |
 | 2 × Cooked Cod | Angelfish, Mandarinfish, Obsidian Bream, Sunfish |

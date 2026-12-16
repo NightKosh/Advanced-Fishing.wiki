@@ -25,6 +25,7 @@ Frozen oceans and snowy beaches can match both the snowy and coastal rules. Ice 
 
 | Biome | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
+| Sulfur Caves | Bonefish | Geyser Salmon | Explosive Crucian |
 | Mushroom Fields | Raw Cod | Raw Salmon | Red Shroomfin, Brown Shroomfin |
 | The End | Ender Shad | Pearl Sardine | Chorus Koi |
 
