@@ -68,13 +68,15 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Mud Tuna | 4 × Clay Ball | Shapeless |
 | Nether Sturgeon | 1 × Netherrack | Shapeless |
 | Pearl Sardine | 1 × Ender Pearl | Shapeless |
+| Phantom Ray | 1 × Phantom Membrane | Shapeless |
 | Quartz Chub | 4 × Nether Quartz | Shapeless |
 | Red Shroomfin | 5 × Red Mushroom | Shapeless |
 | Sandy Bass | 1 × Sand | Shapeless |
+| Sculk Anglerfish | 2 × Sculk | Shapeless |
 | Snowy Walleye | 4 × Snowball | Shapeless |
 | Squid | 1 × Ink Sac | Shapeless |
 | Sunfish | 1 × Gold Ingot | Shapeless |
-| Swamp Plaice | 1 × Lily Pad | Shapeless |
+| Swamp Ray | 1 × Lily Pad | Shapeless |
 | Withered Crucian | 1 × Soul Sand | Shapeless |
 
 ## Crustaceans

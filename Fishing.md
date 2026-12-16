@@ -1,6 +1,6 @@
 [Home](Home) / Fishing
 
-For a first trip, take a regular Fishing Rod to a swamp. A **Mud Tuna** makes four Clay Balls, while a **Swamp Plaice** can become a Lily Pad or Cooked Plaice. The biome at the **bobber** determines the catch. You can stand on one side of a biome boundary and fish across it.
+For a first trip, take a regular Fishing Rod to a swamp. A **Mud Tuna** makes four Clay Balls, while a **Swamp Ray** can become a Lily Pad or Cooked Ray. The biome at the **bobber** determines the catch. You can stand on one side of a biome boundary and fish across it.
 
 These rules assume the default **Override Vanilla Fishing** setting. If a regular rod keeps producing vanilla catches, check that setting on the server.
 
@@ -11,11 +11,12 @@ Read across a row from common to rare. Commas separate possible catches within a
 | Water biome | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
 | --- | --- | --- | --- | --- |
 | Default, including plains and rivers | Raw Cod | Raw Salmon | Catfish, Pike | Explosive Crucian |
-| Swamps and mangrove swamps | Raw Cod | Ruffe | Mud Tuna | Swamp Plaice |
+| Swamps and mangrove swamps | Raw Cod | Ruffe | Mud Tuna | Swamp Ray |
 | Jungles | Raw Cod | Piranha | Sparkling Eel | Mandarinfish |
 | Deserts, badlands and savannas | Raw Cod | Sandy Bass | Golden Koi | Sunfish |
 | Snowy and frozen biomes, groves and ice caves | Raw Cod | Snowy Walleye | Frost Minnow | Glacier Anchovy |
 | Oceans and beaches | Angelfish, Squid | Jellyfish, Pufferfish | Tropical Fish | Sponge Eater |
+| Deep Dark | Glow Squid | Specular Snapper | Sculk Anglerfish | Phantom Ray |
 | Deep oceans | Angelfish, Squid | Jellyfish, Pufferfish | Tropical Fish, Abyssal Lurker | Sponge Eater, Angler Fish |
 
 Frozen oceans and snowy beaches can match both the snowy and coastal rules. Ice caves also use the cave check below.
@@ -45,6 +46,10 @@ At zero luck, 70% of fish rolls in a cave use the depth table. The other 30% use
 | Y ≤ −31 | Iron Bass 10%, Crystal Mullet 25%, Charged Bullhead 25%, Amethyst Catfish 15%, Emerald Salmon 10%, Diamond Koi 5%, Specular Snapper 5%, Cave Trout 5% |
 
 For **Diamond Koi**, aim for Y −31 or lower. At Y −30 the bobber is still in the band above it.
+
+### Deep Dark
+
+At zero luck, 30% of fish rolls in the Deep Dark use the biome row above. The other 70% use the depth table. The **Sculk Anglerfish** accounts for 13% of the biome rolls. Craft one into two Sculk blocks or cook it for one Cooked Angler Fish.
 
 ## Lava
 

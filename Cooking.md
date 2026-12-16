@@ -24,7 +24,7 @@ Values are for **one cooked item**, even when a recipe yields several. Two hunge
 | Cooked Jellyfish | 3 | 0.8 | 4.8 |
 | Cooked Koi | 4 | 2.0 | 16 |
 | Cooked Pike | 8 | 0.7 | 11.2 |
-| Cooked Plaice | 7 | 0.8 | 11.2 |
+| Cooked Ray | 7 | 0.8 | 11.2 |
 | Cooked Salmon | 6 | 0.8 | 9.6 |
 | Cooked Shrimp | 2 | 0.6 | 2.4 |
 | Cooked Squid | 4 | 0.5 | 4 |
@@ -37,7 +37,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 
 | Cooked yield | Use any one of these raw catches |
 | --- | --- |
-| 1 × Cooked Angler Fish | Angler Fish |
+| 1 × Cooked Angler Fish | Angler Fish, Sculk Anglerfish |
 | 1 × Cooked Catfish | Amethyst Catfish, Catfish, Fungi Catfish |
 | 1 × Cooked Cod | Brown Shroomfin, Cave Trout, Charged Bullhead, Copper Minnow, Crystal Mullet, Ender Shad, Frost Minnow, Glacier Anchovy, Iron Bass, Mud Tuna, Nether Sturgeon, Pearl Sardine, Piranha, Pufferfish, Quartz Chub, Red Shroomfin, Ruffe, Sandy Bass, Snowy Walleye, Specular Snapper, Sponge Eater, Tropical Fish |
 | 1 × Cooked Crab | Brain Coral Crab, Bubble Coral Crab, Fire Coral Crab, Horn Coral Crab, Snow Crab, Tube Coral Crab, Vermilion Crab |
@@ -47,7 +47,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | 1 × Cooked Jellyfish | Green Jellyfish, Jellyfish, Magma Jellyfish |
 | 1 × Cooked Koi | Chorus Koi, Cursed Koi, Diamond Koi, Flarefin Koi, Golden Koi |
 | 1 × Cooked Pike | Blaze Pike, Pike |
-| 1 × Cooked Plaice | Swamp Plaice |
+| 1 × Cooked Ray | Phantom Ray, Swamp Ray |
 | 1 × Cooked Salmon | Emerald Salmon |
 | 1 × Cooked Shrimp | Shrimp |
 | 1 × Cooked Squid | Glow Squid, Squid |
