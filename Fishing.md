@@ -14,17 +14,18 @@ Read across a row from common to rare. Commas separate possible catches within a
 | Swamps and mangrove swamps | Raw Cod | Ruffe | Mud Tuna | Swamp Ray |
 | Jungles | Raw Cod | Piranha | Sparkling Eel | Mandarinfish |
 | Deserts, badlands and savannas | Raw Cod | Sandy Bass | Golden Koi | Sunfish |
-| Snowy and frozen biomes, groves and ice caves | Raw Cod | Snowy Walleye | Frost Minnow | Glacier Anchovy |
+| Snowy and frozen biomes and groves | Raw Cod | Snowy Walleye | Frost Minnow | Glacier Anchovy |
 | Oceans and beaches | Angelfish, Squid | Jellyfish, Pufferfish | Tropical Fish | Sponge Eater |
 | Deep Dark | Glow Squid | Specular Snapper | Sculk Anglerfish | Phantom Ray |
 | Deep oceans | Angelfish, Squid | Jellyfish, Pufferfish | Tropical Fish, Abyssal Lurker | Sponge Eater, Angler Fish |
 
-Frozen oceans and snowy beaches can match both the snowy and coastal rules. Ice caves also use the cave check below.
+Frozen oceans and snowy beaches can match both the snowy and coastal rules.
 
 ### Three-tier biomes
 
 | Biome | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
+| Ice Caves | Snowy Walleye | Frost Minnow | Glacier Anchovy |
 | Sulfur Caves | Bonefish | Geyser Salmon | Explosive Crucian |
 | Mushroom Fields | Raw Cod | Raw Salmon | Red Shroomfin, Brown Shroomfin |
 | The End | Ender Shad | Pearl Sardine | Chorus Koi |

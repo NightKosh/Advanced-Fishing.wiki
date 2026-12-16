@@ -48,7 +48,7 @@ These odds apply **within** a four-tier table. The same distribution applies to 
 
 For example, at zero luck a surface jungle catch has a 77% chance to be fish. Mandarinfish is the only tier 4 catch there, so its overall chance is **77% × 7% = 5.39%**.
 
-## Sulfur Caves, Mushroom Fields and the End
+## Ice Caves, Sulfur Caves, Mushroom Fields and the End
 
 | Luck | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
