@@ -39,7 +39,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | Cooked yield | Use any one of these raw catches |
 | --- | --- |
 | 1 × Cooked Angler Fish | Angler Fish, Sculk Anglerfish |
-| 1 × Cooked Catfish | Amethyst Catfish, Catfish, Fungi Catfish |
+| 1 × Cooked Catfish | Amethyst Catfish, Catfish, Fungi Catfish, Glacial Catfish |
 | 1 × Cooked Cod | Armored Cod, Brown Shroomfin, Cave Trout, Charged Bullhead, Copper Minnow, Crystal Mullet, Ender Shad, Frost Minnow, Glacier Anchovy, Iron Bass, Mud Tuna, Nether Sturgeon, Pearl Sardine, Piranha, Quartz Chub, Red Shroomfin, Ruffe, Sandy Bass, Snowy Walleye, Specular Snapper, Sponge Eater, Tropical Fish |
 | 1 × Cooked Crab | Brain Coral Crab, Bubble Coral Crab, Fire Coral Crab, Horn Coral Crab, Snow Crab, Tube Coral Crab, Vermilion Crab |
 | 1 × Cooked Crayfish | Brimstone Crayfish, Crayfish |
@@ -47,11 +47,11 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | 1 × Cooked Eel | Abyssal Lurker, Mossy Eel, Sparkling Eel |
 | 1 × Cooked Jellyfish | Green Jellyfish, Jellyfish, Magma Jellyfish |
 | 1 × Cooked Koi | Chorus Koi, Cursed Koi, Diamond Koi, Flarefin Koi, Golden Koi |
-| 1 × Cooked Pike | Blaze Pike, Pike |
+| 1 × Cooked Pike | Blaze Pike, Frostfang, Pike |
 | 1 × Cooked Ray | Bloomtail, Phantom Ray, Swamp Ray |
 | 1 × Cooked Salmon | Emerald Salmon, Geyser Salmon |
 | 1 × Cooked Shrimp | Shrimp |
-| 1 × Cooked Pufferfish | Dripstone Pufferfish, Pufferfish, Sulfurspine |
+| 1 × Cooked Pufferfish | Dripstone Pufferfish, Frostspine, Pufferfish, Sulfurspine |
 | 1 × Cooked Squid | Glow Squid, Squid |
 | 2 × Cooked Cod | Angelfish, Mandarinfish, Obsidian Bream, Sunfish |
 | 2 × Cooked Crab | Spider Crab |
