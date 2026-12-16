@@ -46,6 +46,7 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Abyssal Lurker | 4 × Prismarine Shard | Shapeless |
 | Amethyst Catfish | 1 × Amethyst Shard | Shapeless |
 | Angler Fish | 2 × Prismarine Crystals | Shapeless |
+| Armored Cod | 2 × Flint | Shapeless |
 | Blaze Pike | 1 × Blaze Rod | Shapeless |
 | Bonefish | 3 × Bone | Shapeless |
 | Brown Shroomfin | 5 × Brown Mushroom | Shapeless |
@@ -54,6 +55,7 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Coal Crucian | 1 × Coal | Shapeless |
 | Copper Minnow | 1 × Raw Copper | Shapeless |
 | Crystal Mullet | 5 × Lapis Lazuli | Shapeless |
+| Dripstone Pufferfish | 4 × Pointed Dripstone | Shapeless |
 | Emerald Salmon | 1 × Emerald | Shapeless |
 | Ender Shad | 1 × End Stone | Shapeless |
 | Explosive Crucian | 3 × Gunpowder | Shapeless |

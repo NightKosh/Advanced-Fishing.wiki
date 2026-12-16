@@ -27,6 +27,7 @@ Values are for **one cooked item**, even when a recipe yields several. Two hunge
 | Cooked Ray | 7 | 0.8 | 11.2 |
 | Cooked Salmon | 6 | 0.8 | 9.6 |
 | Cooked Shrimp | 2 | 0.6 | 2.4 |
+| Cooked Pufferfish | 4 | 0.8 | 6.4 |
 | Cooked Squid | 4 | 0.5 | 4 |
 
 Saturation points = hunger points × 2 × saturation modifier. **Cooked Catfish** restores the most hunger. **Cooked Koi** gives the most saturation when your hunger bar is nearly full.
@@ -39,7 +40,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | --- | --- |
 | 1 × Cooked Angler Fish | Angler Fish, Sculk Anglerfish |
 | 1 × Cooked Catfish | Amethyst Catfish, Catfish, Fungi Catfish |
-| 1 × Cooked Cod | Brown Shroomfin, Cave Trout, Charged Bullhead, Copper Minnow, Crystal Mullet, Ender Shad, Frost Minnow, Glacier Anchovy, Iron Bass, Mud Tuna, Nether Sturgeon, Pearl Sardine, Piranha, Pufferfish, Quartz Chub, Red Shroomfin, Ruffe, Sandy Bass, Snowy Walleye, Specular Snapper, Sponge Eater, Tropical Fish |
+| 1 × Cooked Cod | Armored Cod, Brown Shroomfin, Cave Trout, Charged Bullhead, Copper Minnow, Crystal Mullet, Ender Shad, Frost Minnow, Glacier Anchovy, Iron Bass, Mud Tuna, Nether Sturgeon, Pearl Sardine, Piranha, Quartz Chub, Red Shroomfin, Ruffe, Sandy Bass, Snowy Walleye, Specular Snapper, Sponge Eater, Tropical Fish |
 | 1 × Cooked Crab | Brain Coral Crab, Bubble Coral Crab, Fire Coral Crab, Horn Coral Crab, Snow Crab, Tube Coral Crab, Vermilion Crab |
 | 1 × Cooked Crayfish | Brimstone Crayfish, Crayfish |
 | 1 × Cooked Crucian | Coal Crucian, Explosive Crucian, Withered Crucian |
@@ -50,6 +51,7 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | 1 × Cooked Ray | Phantom Ray, Swamp Ray |
 | 1 × Cooked Salmon | Emerald Salmon, Geyser Salmon |
 | 1 × Cooked Shrimp | Shrimp |
+| 1 × Cooked Pufferfish | Dripstone Pufferfish, Pufferfish |
 | 1 × Cooked Squid | Glow Squid, Squid |
 | 2 × Cooked Cod | Angelfish, Mandarinfish, Obsidian Bream, Sunfish |
 | 2 × Cooked Crab | Spider Crab |

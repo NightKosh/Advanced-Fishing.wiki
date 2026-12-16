@@ -25,6 +25,7 @@ Frozen oceans and snowy beaches can match both the snowy and coastal rules.
 
 | Biome | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
+| Dripstone Caves | Armored Cod | Dripstone Pufferfish | Cave Trout |
 | Ice Caves | Snowy Walleye | Frost Minnow | Glacier Anchovy |
 | Sulfur Caves | Bonefish | Geyser Salmon | Explosive Crucian |
 | Mushroom Fields | Raw Cod | Raw Salmon | Red Shroomfin, Brown Shroomfin |
