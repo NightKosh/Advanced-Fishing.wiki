@@ -44,11 +44,11 @@ Each name in the right column is an **alternative**. The quantity on the left is
 | 1 × Cooked Crab | Brain Coral Crab, Bubble Coral Crab, Fire Coral Crab, Horn Coral Crab, Snow Crab, Tube Coral Crab, Vermilion Crab |
 | 1 × Cooked Crayfish | Brimstone Crayfish, Crayfish |
 | 1 × Cooked Crucian | Coal Crucian, Explosive Crucian, Withered Crucian |
-| 1 × Cooked Eel | Abyssal Lurker, Sparkling Eel |
+| 1 × Cooked Eel | Abyssal Lurker, Mossy Eel, Sparkling Eel |
 | 1 × Cooked Jellyfish | Green Jellyfish, Jellyfish, Magma Jellyfish |
 | 1 × Cooked Koi | Chorus Koi, Cursed Koi, Diamond Koi, Flarefin Koi, Golden Koi |
 | 1 × Cooked Pike | Blaze Pike, Pike |
-| 1 × Cooked Ray | Phantom Ray, Swamp Ray |
+| 1 × Cooked Ray | Bloomtail, Phantom Ray, Swamp Ray |
 | 1 × Cooked Salmon | Emerald Salmon, Geyser Salmon |
 | 1 × Cooked Shrimp | Shrimp |
 | 1 × Cooked Pufferfish | Dripstone Pufferfish, Pufferfish, Sulfurspine |

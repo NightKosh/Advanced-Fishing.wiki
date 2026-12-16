@@ -27,6 +27,7 @@ Frozen oceans and snowy beaches can match both the snowy and coastal rules.
 | --- | --- | --- | --- |
 | Dripstone Caves | Armored Cod | Dripstone Pufferfish | Cave Trout |
 | Ice Caves | Snowy Walleye | Frost Minnow | Glacier Anchovy |
+| Lush Caves | Mud Tuna | Mossy Eel | Bloomtail |
 | Sulfur Caves | Bonefish | Geyser Salmon | Sulfurspine |
 | Mushroom Fields | Raw Cod | Raw Salmon | Red Shroomfin, Brown Shroomfin |
 | The End | Ender Shad | Pearl Sardine | Chorus Koi |

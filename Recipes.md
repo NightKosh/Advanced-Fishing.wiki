@@ -57,6 +57,8 @@ One input item is enough unless a quantity is shown. For a horizontal pair, plac
 | Crystal Mullet | 5 × Lapis Lazuli | Shapeless |
 | Dripstone Pufferfish | 4 × Pointed Dripstone | Shapeless |
 | Sulfurspine | 4 × Sulfur Spike | Shapeless |
+| Mossy Eel | 1 × Moss Block | Shapeless |
+| Bloomtail | 1 × Spore Blossom | Shapeless |
 | Emerald Salmon | 1 × Emerald | Shapeless |
 | Ender Shad | 1 × End Stone | Shapeless |
 | Explosive Crucian | 3 × Gunpowder | Shapeless |
