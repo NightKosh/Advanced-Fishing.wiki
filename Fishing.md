@@ -33,7 +33,7 @@ Save **Pearl Sardine** for an Ender Pearl or **Chorus Koi** for four Popped Chor
 
 Cave biomes qualify at any height. In other biomes, the bobber must be **below Y 50** with the sky blocked above the water. A roof over a pond at sea level will not turn it into a cave.
 
-At zero luck, 70% of fish rolls in a cave use the depth table. The other 30% use the biome. Each point of luck shifts one percentage point toward the depth table. The numbers below apply only after the depth table is selected.
+At zero luck, 70% of fish rolls in a cave use the depth table. The other 30% use the biome. Each point of luck shifts one percentage point toward the depth table. At -10, -20 and -30 luck, fish account for 30% of all water catches. Of those fish rolls, 60%, 50% and 40% respectively use the depth table. The numbers below apply only after the depth table is selected.
 
 | Bobber height | Catches within the depth table |
 | --- | --- |

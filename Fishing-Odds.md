@@ -8,6 +8,9 @@ First the game picks junk, fish or treasure. These percentages apply to a succes
 
 | Luck | Junk | Fish | Treasure |
 | --- | --- | --- | --- |
+| -30 | 70% | 30% | 0% |
+| -20 | 70% | 30% | 0% |
+| -10 | 70% | 30% | 0% |
 | -5 | 45% | 55% | 0% |
 | -3 | 35% | 65% | 0% |
 | -1 | 25% | 73% | 2% |
@@ -19,6 +22,8 @@ First the game picks junk, fish or treasure. These percentages apply to a succes
 | 5 | 0% | 92% | 8% |
 | 6 | 0% | 91% | 9% |
 
+[Curse of Misfortune of the Sea](Enchantments) gives -10, -20 or -30 luck before other bonuses. At **-10 luck or lower**, junk is capped at 70%. The remaining 30% of water catches are fish. Lower luck still affects fish tiers and cave selection. The tier odds below only apply if the game reaches a fish table.
+
 The fish roll then selects a [biome or cave table](Fishing). In an unsupported biome the mod uses the default fish table. If that also yields nothing, it falls back to vanilla fish.
 
 ## Four-tier catches
@@ -27,6 +32,9 @@ These odds apply **within** a four-tier table. The same distribution applies to 
 
 | Luck | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
 | --- | --- | --- | --- | --- |
+| -30 | 88.46% | 11.54% | 0% | 0% |
+| -20 | 85% | 15% | 0% | 0% |
+| -10 | 78.57% | 21.43% | 0% | 0% |
 | -5 | 72.73% | 27.27% | 0% | 0% |
 | -3 | 67.66% | 29.85% | 2.49% | 0% |
 | -1 | 56% | 30% | 9.5% | 4.5% |
@@ -44,6 +52,9 @@ For example, at zero luck a surface jungle catch has a 77% chance to be fish. Ma
 
 | Luck | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
+| -30 | 100% | 0% | 0% |
+| -20 | 100% | 0% | 0% |
+| -10 | 86.54% | 13.46% | 0% |
 | -5 | 70% | 24% | 6% |
 | -3 | 62% | 28% | 10% |
 | -1 | 54% | 32% | 14% |
@@ -59,7 +70,7 @@ For custom luck values, each entry gets a weight of `max(0, floor(weight + quali
 
 ## Nether lava
 
-There is no junk roll. Treasure starts at 3% and gains one percentage point per point of luck. The remaining catches use the local four-tier table. At +5 luck, 8% of catches are treasure and 92% use the biome table.
+There is no junk roll. Treasure starts at 3% and gains one percentage point per point of luck. At -10, -20 and -30 luck, treasure is at 0% and every catch uses the four-tier table. At +5 luck, 8% of catches are treasure and 92% use the biome table.
 
 | Treasure | Share of treasure | Overall at +5 |
 | --- | ---: | ---: |
